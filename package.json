@@ -1,0 +1,23 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'Build step completed!'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r1u2c3h4i5/jenkins-test-app.git"
+  },
+  "author": "Ruchi Gupta",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/r1u2c3h4i5/jenkins-test-app/issues"
+  },
+  "homepage": "https://github.com/r1u2c3h4i5/jenkins-test-app#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
